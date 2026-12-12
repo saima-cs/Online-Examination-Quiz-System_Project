@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Quiz | Online Examination &amp; Quiz System</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/examination.css">
+</head>
+<body data-protected="true">
+
+  <header class="topbar">
+    <a href="dashboard.html" class="back-link">← Dashboard</a>
+    <div class="topbar-right">
+      <span class="topbar-user js-student-name"></span>
+      <button type="button" class="btn btn-logout js-logout">Logout</button>
+    </div>
+  </header>
+
+  <main class="exam-container">
+
+    <!-- 1) Choose a quiz -->
+    <section id="chooseScreen">
+      <h1 class="page-title">🧠 Online Quiz</h1>
+      <p class="page-subtitle">Pick a topic. Each quiz has 5 questions and shows the correct answers at the end.</p>
+
+      <div class="choose-grid">
+        <button type="button" class="choose-card" data-category="cpp">
+          <div class="icon">💻</div>
+          <h3>C++ Basics</h3>
+          <p>Syntax, operators, functions and structs</p>
+        </button>
+        <button type="button" class="choose-card" data-category="web">
+          <div class="icon">🌐</div>
+          <h3>Web Basics</h3>
+          <p>HTML, CSS and JavaScript</p>
+        </button>
+        <button type="button" class="choose-card" data-category="general">
+          <div class="icon">🖥️</div>
+          <h3>General IT</h3>
+          <p>Computer fundamentals</p>
+        </button>
+      </div>
+      <p id="chooseMessage" class="form-message"></p>
+    </section>
+
+    <!-- 2) Quiz screen -->
+    <section id="quizScreen" class="hidden">
+      <div class="exam-header">
+        <h2 id="quizTitle">Quiz</h2>
+        <div class="timer" id="quizCounter">1 / 5</div>
+      </div>
+
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+      <div class="question-card">
+        <span class="question-number" id="questionNumber"></span>
+        <h3 class="question-text" id="questionText"></h3>
+        <div id="optionsBox"></div>
+      </div>
+
+      <div class="exam-actions">
+        <button type="button" id="prevBtn" class="btn btn-outline">← Previous</button>
+        <button type="button" id="nextBtn" class="btn btn-primary">Next →</button>
+        <button type="button" id="submitBtn" class="btn btn-primary">Submit Quiz</button>
+      </div>
+    </section>
+
+    <!-- 3) Result + review -->
+    <section id="resultScreen" class="hidden">
+      <div class="result-card">
+        <div class="score-circle">
+          <strong id="resultPercent">0%</strong>
+          <span id="resultGrade">Grade</span>
+        </div>
+        <h2 id="resultTitle">Quiz Result</h2>
+        <p class="result-line" id="resultMarks"></p>
+        <p class="result-line" id="resultCorrect"></p>
+        <p class="result-line" id="resultSaved"></p>
+
+        <div class="review-list" id="reviewList"></div>
+
+        <div class="result-actions">
+          <button type="button" id="againBtn" class="btn btn-primary">Try Another Quiz</button>
+          <a href="results.html" class="btn btn-outline">My Results</a>
+          <a href="dashboard.html" class="btn btn-outline">Dashboard</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

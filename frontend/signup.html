@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | Online Examination &amp; Quiz System</title>
+
+  <!-- CSS files (shared first, then page-specific) -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-body">
+
+  <main class="login-wrapper">
+
+    <!-- Left side: branding -->
+    <section class="login-brand">
+      <div class="brand-icon">📝</div>
+      <h1>Create Your Account</h1>
+      <p>First register your name, roll number, semester, section and email. After that you can log in and take exams and quizzes.</p>
+    </section>
+
+    <!-- Right side: sign up form -->
+    <section class="login-card">
+      <h2>Student Sign Up</h2>
+      <p class="subtitle">Enter your correct details</p>
+
+      <form id="signupForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="e.g. Ali Khan" maxlength="50" autocomplete="off">
+          <small class="error-text" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="rollNumber">Roll Number</label>
+          <input type="text" id="rollNumber" placeholder="e.g. 26BSCS001" maxlength="9" autocomplete="off">
+          <small class="error-text" id="rollError"></small>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="semester">Semester</label>
+            <select id="semester">
+              <option value="">Select</option>
+              <option value="1">1</option><option value="2">2</option>
+              <option value="3">3</option><option value="4">4</option>
+              <option value="5">5</option><option value="6">6</option>
+              <option value="7">7</option><option value="8">8</option>
+            </select>
+            <small class="error-text" id="semesterError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="section">Section</label>
+            <input type="text" id="section" placeholder="e.g. A" maxlength="10" autocomplete="off">
+            <small class="error-text" id="sectionError"></small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="e.g. ali.khan@gmail.com" maxlength="60" autocomplete="off">
+          <small class="error-text" id="emailError"></small>
+        </div>
+
+        <button type="submit" id="signupButton" class="btn btn-primary btn-block">Create Account</button>
+
+        <p id="formMessage" class="form-message"></p>
+      </form>
+
+      <p class="hint">Roll number format: <strong>26BSCS001</strong><br>You will use the same name and roll number to log in.</p>
+      <p class="switch-link">Already registered? <a href="login.html">Log in</a></p>
+    </section>
+
+  </main>
+
+  <!-- JavaScript files (shared first, then page-specific) -->
+  <script src="js/main.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>

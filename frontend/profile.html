@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile | Online Examination &amp; Quiz System</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body data-protected="true">
+
+  <header class="topbar">
+    <a href="dashboard.html" class="back-link">← Dashboard</a>
+    <div class="topbar-right">
+      <span class="topbar-user js-student-name"></span>
+      <button type="button" class="btn btn-logout js-logout">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">My Profile</h1>
+    <p class="page-subtitle">Your student information.</p>
+
+    <p id="profileMessage" class="form-message">Loading...</p>
+
+    <section id="profileBox" class="panel hidden">
+      <div class="profile-head">
+        <div class="profile-avatar" id="avatar">S</div>
+        <div>
+          <h2 id="profileName"></h2>
+          <span id="profileRoll"></span>
+        </div>
+      </div>
+
+      <div class="profile-grid">
+        <div class="profile-item"><small>Full Name</small><strong id="pFullName"></strong></div>
+        <div class="profile-item"><small>Roll Number</small><strong id="pRoll"></strong></div>
+        <div class="profile-item"><small>Program</small><strong id="pProgram"></strong></div>
+        <div class="profile-item"><small>Semester</small><strong id="pSemester"></strong></div>
+        <div class="profile-item"><small>Section</small><strong id="pSection"></strong></div>
+        <div class="profile-item"><small>Email</small><strong id="pEmail"></strong></div>
+      </div>
+
+      <p id="incompleteNote" class="note-box hidden" style="margin-top:18px;">
+        Your profile is not complete. Press <strong>Edit Profile</strong> and fill in the missing details.
+      </p>
+
+      <div class="profile-actions">
+        <button type="button" id="editBtn" class="btn btn-outline">✏️ Edit Profile</button>
+      </div>
+    </section>
+
+    <!-- Edit form (name and roll number cannot be changed) -->
+    <form id="editForm" class="panel edit-form hidden" novalidate>
+      <h2>Edit Profile</h2>
+      <div class="edit-grid">
+        <div class="field">
+          <label for="eSemester">Semester</label>
+          <select id="eSemester">
+            <option value="">Select</option>
+            <option value="1">1</option><option value="2">2</option>
+            <option value="3">3</option><option value="4">4</option>
+            <option value="5">5</option><option value="6">6</option>
+            <option value="7">7</option><option value="8">8</option>
+          </select>
+          <small class="error-text" id="eSemesterError"></small>
+        </div>
+        <div class="field">
+          <label for="eSection">Section</label>
+          <input type="text" id="eSection" placeholder="e.g. A" maxlength="10" autocomplete="off">
+          <small class="error-text" id="eSectionError"></small>
+        </div>
+        <div class="field wide">
+          <label for="eEmail">Email</label>
+          <input type="email" id="eEmail" placeholder="e.g. name@gmail.com" maxlength="60" autocomplete="off">
+          <small class="error-text" id="eEmailError"></small>
+        </div>
+      </div>
+      <div class="edit-actions">
+        <button type="submit" id="saveBtn" class="btn btn-primary">Save</button>
+        <button type="button" id="cancelBtn" class="btn btn-outline">Cancel</button>
+      </div>
+      <p id="editMessage" class="form-message"></p>
+    </form>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

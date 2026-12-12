@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examination | Online Examination &amp; Quiz System</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/examination.css">
+</head>
+<body data-protected="true">
+
+  <header class="topbar">
+    <a href="dashboard.html" class="back-link" id="backLink">← Dashboard</a>
+    <div class="topbar-right">
+      <span class="topbar-user js-student-name"></span>
+      <button type="button" class="btn btn-logout js-logout">Logout</button>
+    </div>
+  </header>
+
+  <main class="exam-container">
+
+    <!-- 0) Choose a subject -->
+    <section id="subjectScreen">
+      <h1 class="page-title">📝 Examination</h1>
+      <p class="page-subtitle">Choose one of the 5 subjects to take the exam in.</p>
+
+      <div class="choose-grid">
+        <button type="button" class="choose-card" data-subject="ict" data-title="Application of ICT">
+          <div class="icon">💻</div>
+          <h3>Application of ICT</h3>
+          <p>Computers, internet, MS Office, networks and security</p>
+        </button>
+        <button type="button" class="choose-card" data-subject="english" data-title="Functional English">
+          <div class="icon">📖</div>
+          <h3>Functional English</h3>
+          <p>Grammar, vocabulary, writing and communication</p>
+        </button>
+        <button type="button" class="choose-card" data-subject="programming" data-title="Programming Fundamentals">
+          <div class="icon">⌨️</div>
+          <h3>Programming Fundamentals</h3>
+          <p>C++ basics, loops, arrays, pointers and functions</p>
+        </button>
+        <button type="button" class="choose-card" data-subject="physics" data-title="Applied Physics">
+          <div class="icon">⚛️</div>
+          <h3>Applied Physics</h3>
+          <p>Units, motion, energy, electricity and light</p>
+        </button>
+        <button type="button" class="choose-card" data-subject="islamic" data-title="Islamic Studies">
+          <div class="icon">🕌</div>
+          <h3>Islamic Studies</h3>
+          <p>Pillars of Islam, Quran, Seerah and Islamic history</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- 1) Start screen -->
+    <section id="startScreen" class="info-card hidden">
+      <h1 id="startTitle">Examination</h1>
+      <p id="startSubtitle">Application of ICT</p>
+
+      <div class="info-stats">
+        <div class="info-stat"><strong>10</strong><span>Questions</span></div>
+        <div class="info-stat"><strong>15 min</strong><span>Time Limit</span></div>
+        <div class="info-stat"><strong>20</strong><span>Total Marks</span></div>
+      </div>
+
+      <p class="note-box">Each attempt shows <strong>10 random questions</strong> picked from a bank of <strong>50 questions</strong> (4 easy, 4 medium and 2 hard).</p>
+      <p style="margin-top:14px;">Read the <a href="instructions.html">exam instructions</a> first. The timer starts when you press the button.</p>
+      <div class="result-actions">
+        <button type="button" id="startBtn" class="btn btn-primary">Start Examination</button>
+        <button type="button" id="changeSubjectBtn" class="btn btn-outline">← Change Subject</button>
+      </div>
+      <p id="startMessage" class="form-message"></p>
+    </section>
+
+    <!-- 2) Exam screen -->
+    <section id="examScreen" class="hidden">
+      <div class="exam-header">
+        <h2 id="examTitle">Examination</h2>
+        <div class="timer" id="timer">15:00</div>
+      </div>
+
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+      <div class="question-card" id="questionCard">
+        <span class="question-number" id="questionNumber"></span>
+        <span class="difficulty-badge" id="difficultyBadge"></span>
+        <h3 class="question-text" id="questionText"></h3>
+        <div id="optionsBox"></div>
+      </div>
+
+      <div class="exam-actions">
+        <button type="button" id="prevBtn" class="btn btn-outline">← Previous</button>
+        <button type="button" id="nextBtn" class="btn btn-primary">Next →</button>
+        <button type="button" id="submitBtn" class="btn btn-primary">Submit Exam</button>
+      </div>
+
+      <div class="nav-panel">
+        <h3>Question Navigator</h3>
+        <div class="nav-grid" id="navGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3) Result screen -->
+    <section id="resultScreen" class="hidden">
+      <div class="result-card">
+        <div class="score-circle">
+          <strong id="resultPercent">0%</strong>
+          <span id="resultGrade">Grade</span>
+        </div>
+        <h2 id="resultStatus">Result</h2>
+        <p class="result-line" id="resultMarks"></p>
+        <p class="result-line" id="resultCorrect"></p>
+        <p class="result-line" id="resultSaved"></p>
+
+        <div class="result-actions">
+          <a href="results.html" class="btn btn-primary">View My Results</a>
+          <a href="dashboard.html" class="btn btn-outline">Back to Dashboard</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/examination.js"></script>
+</body>
+</html>

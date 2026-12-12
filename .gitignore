@@ -1,0 +1,15 @@
+
+# Compiled files
+*.exe
+*.o
+*.obj
+
+# Database and student records
+database/
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets
+.env
+

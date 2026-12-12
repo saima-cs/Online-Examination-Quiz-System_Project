@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login | Online Examination &amp; Quiz System</title>
+
+  <!-- CSS files (shared first, then page-specific) -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-body">
+
+  <main class="login-wrapper">
+
+    <!-- Left side: branding -->
+    <section class="login-brand">
+      <div class="brand-icon">🎓</div>
+      <h1>Online Examination &amp; Quiz System</h1>
+      <p>Log in with your name and roll number to start your exams and quizzes.</p>
+    </section>
+
+    <!-- Right side: login form -->
+    <section class="login-card">
+      <h2>Student Login</h2>
+      <p class="subtitle">Please enter your details</p>
+
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="e.g. Ali Khan" autocomplete="off">
+          <small class="error-text" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="rollNumber">Roll Number</label>
+          <input type="text" id="rollNumber" placeholder="e.g. 26BSCS001" maxlength="9" autocomplete="off">
+          <small class="error-text" id="rollError"></small>
+        </div>
+
+        <button type="submit" id="loginButton" class="btn btn-primary btn-block">Login</button>
+
+        <p id="formMessage" class="form-message"></p>
+      </form>
+
+      <p class="hint">Roll number format: <strong>26BSCS001</strong></p>
+      <p class="switch-link">New student? <a href="signup.html">Create your account</a></p>
+    </section>
+
+  </main>
+
+  <!-- JavaScript files (shared first, then page-specific) -->
+  <script src="js/main.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

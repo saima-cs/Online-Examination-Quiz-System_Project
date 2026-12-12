@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Online Examination &amp; Quiz System</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body data-protected="true">
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <a href="dashboard.html" class="topbar-brand">🎓 Exam &amp; Quiz System</a>
+    </div>
+    <div class="topbar-right">
+      <span class="topbar-user"><span class="js-student-name"></span> (<span class="js-student-roll"></span>)</span>
+    </div>
+  </header>
+
+  <div class="app-layout">
+
+    <!-- Left sidebar: the same 5 options + Logout -->
+    <aside class="sidebar" id="sidebar">
+      <div class="side-user">
+        <div class="side-avatar" id="sideAvatar">S</div>
+        <div>
+          <strong class="js-student-name"></strong>
+          <small class="js-student-roll"></small>
+        </div>
+      </div>
+
+      <div class="side-title">Menu</div>
+      <a href="examination.html" class="side-link"><span class="side-icon">📝</span> Start Examination</a>
+      <a href="quiz.html" class="side-link"><span class="side-icon">🧠</span> Online Quiz</a>
+      <a href="results.html" class="side-link"><span class="side-icon">📊</span> My Results</a>
+      <a href="instructions.html" class="side-link"><span class="side-icon">📋</span> Exam Instructions</a>
+      <a href="profile.html" class="side-link"><span class="side-icon">👤</span> My Profile</a>
+
+      <button type="button" class="side-logout js-logout">🚪 Logout</button>
+    </aside>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="app-main">
+      <main class="container">
+
+        <section class="welcome">
+          <h1>Welcome, <span class="js-student-name">Student</span>!</h1>
+          <p>Roll Number: <strong class="js-student-roll"></strong> &nbsp;|&nbsp; Choose an option below to continue.</p>
+        </section>
+
+        <!-- The 5 options as cards -->
+        <section class="card-grid">
+
+          <a href="examination.html" class="dash-card">
+            <div class="dash-icon">📝</div>
+            <h3>Start Examination</h3>
+            <p>Choose one of 5 subjects and take the timed exam.</p>
+            <span class="go">Start now →</span>
+          </a>
+
+          <a href="quiz.html" class="dash-card">
+            <div class="dash-icon">🧠</div>
+            <h3>Online Quiz</h3>
+            <p>Practice with short quizzes and see the correct answers.</p>
+            <span class="go">Play quiz →</span>
+          </a>
+
+          <a href="results.html" class="dash-card">
+            <div class="dash-icon">📊</div>
+            <h3>My Results</h3>
+            <p>See your marks, grades and previous attempts.</p>
+            <span class="go">View results →</span>
+          </a>
+
+          <a href="instructions.html" class="dash-card">
+            <div class="dash-icon">📋</div>
+            <h3>Exam Instructions</h3>
+            <p>Read the rules before you start the examination.</p>
+            <span class="go">Read rules →</span>
+          </a>
+
+          <a href="profile.html" class="dash-card">
+            <div class="dash-icon">👤</div>
+            <h3>My Profile</h3>
+            <p>View your student information.</p>
+            <span class="go">Open profile →</span>
+          </a>
+
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
